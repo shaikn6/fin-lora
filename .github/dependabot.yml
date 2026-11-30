@@ -7,3 +7,4 @@ updates:
     groups:
       github-actions:
         patterns: ["*"]
+    open-pull-requests-limit: 0
